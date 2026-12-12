@@ -1,0 +1,55 @@
+// Garant Advocats · catalán, inglés y ruso (el castellano está en el HTML). Su web original ya se publicaba en estos cuatro idiomas.
+window.I18N_CA = {
+  _title: 'Garant Advocats · Advocats a Lloret de Mar',
+  _desc: 'Despatx d’advocats a Lloret de Mar: civil, família i successions, penal, laboral, estrangeria, administratiu, mercantil i extrajudicial. C/ Girona 36 · 872 98 72 10.',
+  skip: 'Salta al contingut', homeL: 'Garant Advocats, torna a l’inici', navL: 'Seccions', langL: 'Idioma', menuL: 'Menú principal', thumbL: 'Índex d’àrees',
+  n1: 'Què t’ha passat?', n2: 'Àrees', n3: 'El despatx', n4: 'Contacte',
+  motto: 'La millor garantia dels teus drets', h1: 'Advocats a Lloret de Mar',
+  lede: 'Civil, família i successions, penal, laboral, estrangeria, administratiu i mercantil, per a particulars i empreses.',
+  cta1: 'Què t’ha passat?', cta2: 'Truca al', urgK: 'Han detingut un familiar?', urgV: 'Assistència al detingut: truca’ns.', addrS: 'C/ Girona, 36 · Lloret de Mar',
+  sH: 'Què t’ha passat?', sP: 'Tria la situació que s’assembla més a la teva. Et diem en quina àrea del despatx la portem i què fem.', sL: 'Situacions',
+  cH: 'Vuit àrees del Dret', cP: 'Un despatx multidisciplinari per a empresaris i particulars, amb despatxos col·laboradors a la resta de l’Estat.',
+  dH: 'Qui som', d1: 'Garant Advocats neix de la unió de tres professionals del Dret. Venim de l’empresa privada, de l’exercici de professions liberals i de l’Administració pública, i sumem aquesta experiència per trobar la millor solució.', d2: 'Oferim atenció personalitzada i busquem el màxim grau de confiança amb cada client, amb honoraris ajustats.',
+  fH: 'Honoraris clars des del principi', fP: 'Abans de començar signem un full d’encàrrec professional, com demanen les normes deontològiques de l’advocacia: saps què farem i quant costarà, amb facilitats de pagament.',
+  b1: 'Llicenciat en Dret per la Universitat de Girona. Màster en Pràctica Jurídica de l’Il·lustre Col·legi de l’Advocacia de Barcelona.', b2: 'Llicenciat en Dret per la Universitat de Girona. Màster en Pràctica Jurídica de l’Il·lustre Col·legi de l’Advocacia de Girona.',
+  kH: 'Contacte', kAddr: 'Adreça', acc: 'Entrada accessible amb cadira de rodes.', dir: 'Com arribar-hi', kTel: 'Telèfon', kMail: 'Correu', hoursH: 'Horari',
+  dl1: 'Dilluns', dl2: 'Dimarts', dl3: 'Dimecres', dl4: 'Dijous', dl5: 'Divendres', dl6: 'Dissabte', dl0: 'Diumenge', closed: 'Tancat',
+  aH: 'Explica’ns el teu cas', aSit: 'Si tries una situació a dalt, l’afegim al missatge.', fName: 'Nom', eName: 'Escriu el teu nom.', fTel: 'Telèfon', eTel: 'Escriu un telèfon (mínim 9 xifres).', fMsg: 'Explica’ns breument què ha passat', fSend: 'Envia per correu', fCall: 'Truca', fNote: 'El missatge s’obre al teu programa de correu: aquesta web no envia ni desa les teves dades.',
+  lg1: 'Avís legal', lg2: 'Privacitat', lg3: 'Galetes', lg4: 'Configura les galetes', barL: 'Accions ràpides', bar1: 'Truca', bar2: 'Què t’ha passat?'
+};
+window.I18N_EN = {
+  _title: 'Garant Advocats · Lawyers in Lloret de Mar',
+  _desc: 'Law firm in Lloret de Mar: civil, family and inheritance, criminal, employment, immigration, administrative, commercial and out-of-court work. C/ Girona 36 · +34 872 98 72 10.',
+  skip: 'Skip to content', homeL: 'Garant Advocats, back to top', navL: 'Sections', langL: 'Language', menuL: 'Main menu', thumbL: 'Index of areas',
+  n1: 'What has happened?', n2: 'Areas', n3: 'The firm', n4: 'Contact',
+  motto: 'The best guarantee of your rights', h1: 'Lawyers in Lloret de Mar',
+  lede: 'Civil, family and inheritance, criminal, employment, immigration, administrative and commercial law, for individuals and companies.',
+  cta1: 'What has happened?', cta2: 'Call', urgK: 'Has a relative been arrested?', urgV: 'Assistance for detainees: call us.', addrS: 'C/ Girona, 36 · Lloret de Mar',
+  sH: 'What has happened?', sP: 'Choose the situation closest to yours. We tell you which area of the firm handles it and what we do.', sL: 'Situations',
+  cH: 'Eight areas of law', cP: 'A multidisciplinary firm for business owners and individuals, with partner firms across Spain.',
+  dH: 'Who we are', d1: 'Garant Advocats was founded by three legal professionals. We come from private companies, the liberal professions and public administration, and we bring that experience together to find the best solution.', d2: 'We offer personal attention and aim for the highest level of trust with every client, with fair fees.',
+  fH: 'Clear fees from the start', fP: 'Before we begin we sign a letter of engagement, as the legal profession’s code of conduct requires: you know what we will do and what it will cost, with flexible payment.',
+  b1: 'Law degree from the University of Girona. Master’s in Legal Practice from the Barcelona Bar Association.', b2: 'Law degree from the University of Girona. Master’s in Legal Practice from the Girona Bar Association.',
+  kH: 'Contact', kAddr: 'Address', acc: 'Wheelchair-accessible entrance.', dir: 'Get directions', kTel: 'Phone', kMail: 'Email', hoursH: 'Opening hours',
+  dl1: 'Monday', dl2: 'Tuesday', dl3: 'Wednesday', dl4: 'Thursday', dl5: 'Friday', dl6: 'Saturday', dl0: 'Sunday', closed: 'Closed',
+  aH: 'Tell us about your case', aSit: 'If you choose a situation above, we add it to the message.', fName: 'Name', eName: 'Please write your name.', fTel: 'Phone', eTel: 'Please write a phone number (at least 9 digits).', fMsg: 'Tell us briefly what has happened', fSend: 'Send by email', fCall: 'Call', fNote: 'The message opens in your email app: this website does not send or store your details.',
+  lg1: 'Legal notice', lg2: 'Privacy', lg3: 'Cookies', lg4: 'Cookie settings', barL: 'Quick actions', bar1: 'Call', bar2: 'What has happened?'
+};
+window.I18N_RU = {
+  _title: 'Garant Advocats · Адвокаты в Льорет-де-Мар',
+  _desc: 'Адвокатское бюро в Льорет-де-Мар: гражданское, семейное и наследственное, уголовное, трудовое, иммиграционное, административное и коммерческое право. C/ Girona 36 · +34 872 98 72 10.',
+  skip: 'Перейти к содержанию', homeL: 'Garant Advocats, в начало', navL: 'Разделы', langL: 'Язык', menuL: 'Главное меню', thumbL: 'Указатель направлений',
+  n1: 'Что случилось?', n2: 'Направления', n3: 'О бюро', n4: 'Контакты',
+  motto: 'Лучшая гарантия ваших прав', h1: 'Адвокаты в Льорет-де-Мар',
+  lede: 'Гражданское, семейное и наследственное, уголовное, трудовое, иммиграционное, административное и коммерческое право — для частных лиц и компаний.',
+  cta1: 'Что случилось?', cta2: 'Позвоните:', urgK: 'Задержали родственника?', urgV: 'Помощь задержанным: позвоните нам.', addrS: 'C/ Girona, 36 · Льорет-де-Мар',
+  sH: 'Что случилось?', sP: 'Выберите ситуацию, похожую на вашу. Мы подскажем, какое направление бюро ею занимается и что мы делаем.', sL: 'Ситуации',
+  cH: 'Восемь направлений права', cP: 'Многопрофильное бюро для предпринимателей и частных лиц, с партнёрами по всей Испании.',
+  dH: 'Кто мы', d1: 'Garant Advocats основали три юриста. Мы пришли из частных компаний, свободных профессий и государственной службы и объединяем этот опыт, чтобы найти лучшее решение.', d2: 'Мы работаем с каждым клиентом лично, стремимся к полному доверию и предлагаем разумные гонорары.',
+  fH: 'Понятные гонорары с самого начала', fP: 'Перед началом работы мы подписываем договор поручения, как того требуют правила адвокатской этики: вы знаете, что мы сделаем и сколько это будет стоить, с удобной оплатой.',
+  b1: 'Юридический факультет Университета Жироны. Магистр юридической практики Коллегии адвокатов Барселоны.', b2: 'Юридический факультет Университета Жироны. Магистр юридической практики Коллегии адвокатов Жироны.',
+  kH: 'Контакты', kAddr: 'Адрес', acc: 'Вход доступен для инвалидных колясок.', dir: 'Как добраться', kTel: 'Телефон', kMail: 'Эл. почта', hoursH: 'Часы работы',
+  dl1: 'Понедельник', dl2: 'Вторник', dl3: 'Среда', dl4: 'Четверг', dl5: 'Пятница', dl6: 'Суббота', dl0: 'Воскресенье', closed: 'Закрыто',
+  aH: 'Расскажите о вашем деле', aSit: 'Если вы выберете ситуацию выше, мы добавим её в письмо.', fName: 'Имя', eName: 'Укажите ваше имя.', fTel: 'Телефон', eTel: 'Укажите телефон (не менее 9 цифр).', fMsg: 'Коротко опишите, что случилось', fSend: 'Отправить по почте', fCall: 'Позвонить', fNote: 'Письмо откроется в вашей почтовой программе: сайт не отправляет и не хранит ваши данные.',
+  lg1: 'Правовая информация', lg2: 'Конфиденциальность', lg3: 'Cookies', lg4: 'Настройки cookies', barL: 'Быстрые действия', bar1: 'Позвонить', bar2: 'Что случилось?'
+};
